@@ -68,7 +68,7 @@ h2 code {
 }
 
 #profile_picture  {
-    width: 20%;
+    width: clamp(108px, 20%, 216px);
     height: auto;
     margin-top: 1%;
 }
@@ -88,6 +88,8 @@ h2 code {
 .about #email {
     font-family: 'Ubuntu Mono', serif; 
     margin: auto;
+    column-gap: 1.25rem;
+    text-align: center;
 }
 
 .about .socials {
@@ -182,8 +184,27 @@ h2 code {
     color: white;
 }
 
-.publication .separator {
-    margin-left: -1%;
+.publication .section-3 a {
+    margin-right: .45rem;
+}
+
+@media (max-width: 767px) {
+    body.container { padding-inline: 0; }
+    .about #title-name { text-align: center; }
+    .about #title-name #name { text-wrap: balance; }
+    .about .socials { gap: .4rem; margin-block: .8rem 1rem; }
+    .about .socials a { margin: 0; }
+    .about .interests ul, .honors_list { padding-left: 1.25rem; }
+    .course { margin-top: .7rem; }
+    .section-title { margin-top: 1.35rem; }
+    .news_list li, .honor_item { margin-bottom: .65rem; }
+    .news_list .float-right, .honor_item .float-right {
+        float: none !important;
+        display: block;
+        font-size: .93rem;
+    }
+    .publications .publication { margin-top: 1rem; }
+    .publication .section-3 { margin-top: .3rem; }
 }
 
 .projects .project {
