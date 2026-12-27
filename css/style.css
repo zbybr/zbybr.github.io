@@ -165,16 +165,19 @@ h2 code {
 
 
 .publication .section-3 {
-    margin-top: -.5%;
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    margin-top: .35rem;
     font-family: 'Ubuntu Mono', serif;
     text-decoration: none;
 }
 
-.publication .section-3 a{
+.publication .section-3 a:not(.repo-button) {
     padding: .15%;
 }
 
-.publication .section-3 a:hover {
+.publication .section-3 a:not(.repo-button):hover {
     transition-property: background-color;
     transition-duration: .2s;
     transition-timing-function: ease-in-out;
@@ -184,8 +187,43 @@ h2 code {
     color: white;
 }
 
-.publication .section-3 a {
-    margin-right: .45rem;
+.project-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .3rem .65rem;
+    margin-bottom: .25rem;
+}
+
+.projects .project a.repo-button, .repo-button {
+    display: inline-flex;
+    align-items: center;
+    gap: .3rem;
+    padding: .15rem .48rem;
+    border: 1px solid currentColor;
+    border-radius: .35rem;
+    background: transparent;
+    color: #8c1515;
+    font: 500 .82rem/1.4 'Inter', sans-serif;
+    white-space: nowrap;
+}
+
+.repo-button svg, .repo-button i {
+    width: .92rem;
+    height: .92rem;
+}
+
+.repo-button:disabled {
+    color: #68717b;
+    background: #f7f8f9;
+    border-color: #d4d9de;
+    cursor: default;
+}
+
+a.repo-button:hover, a.repo-button:focus-visible {
+    background: #8c1515;
+    color: white;
+    text-decoration: none;
 }
 
 @media (max-width: 767px) {
